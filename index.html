@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bricks of Olive</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="hud">
+        <div class="brand">
+          <span class="brand-mark">O</span>
+          <span>BRICKS OF OLIVE</span>
+        </div>
+        <div class="hud-stats">
+          <div class="stat">
+            <span class="stat-label">SCORE</span>
+            <strong id="score">000000</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">LIVES</span>
+            <strong id="lives" class="lives">● ● ●</strong>
+          </div>
+          <button id="pauseButton" class="icon-button" type="button" aria-label="一時停止">Ⅱ</button>
+        </div>
+      </header>
+
+      <section class="playfield">
+        <canvas id="gameCanvas" width="960" height="620" aria-label="ブロック崩しゲーム"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="overlay-card">
+            <p id="overlayEyebrow" class="overlay-eyebrow">READY?</p>
+            <h1 id="overlayTitle">BLOCK BREAKER</h1>
+            <p id="overlayText">壁を壊してアイテムを集めよう</p>
+          </div>
+        </div>
+      </section>
+      <section class="game-footer" aria-label="プレイヤー情報">
+        <div class="account-row">
+          <label class="account-field" for="accountName">
+            <span>アカウント名</span>
+            <input id="accountName" type="text" maxlength="16" autocomplete="nickname" placeholder="プレイヤー名" />
+          </label>
+          <button id="startButton" type="button">スタート</button>
+        </div>
+        <div class="ranking">
+          <h2>RANKING</h2>
+          <ol id="rankingList"></ol>
+        </div>
+      </section>
+    </main>
+
+    <script src="./game.js"></script>
+  </body>
+</html>
